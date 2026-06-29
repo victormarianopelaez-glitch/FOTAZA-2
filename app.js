@@ -28,7 +28,7 @@ const dbPool = new Pool({
     password: process.env.DB_PASSWORD,
     port: process.env.DB_PORT,
     max: 2,
-    ssl: { rejectUnauthorized: false }
+    //ssl: { rejectUnauthorized: false }
 });
 
 app.use(session({

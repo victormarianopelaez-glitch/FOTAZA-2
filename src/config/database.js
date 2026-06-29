@@ -11,12 +11,13 @@ const sequelize = new Sequelize(
         dialect: 'postgres',
         port: process.env.DB_PORT || 6543,
         logging: false,
-        dialectOptions: {
-            ssl: {
-                require: true,
-                rejectUnauthorized: false
-            }
-        },
+        // COMENTAMOS EL BLOQUE SSL PARA DESARROLLO LOCAL
+        // dialectOptions: {
+        //     ssl: {
+        //         require: true,
+        //         rejectUnauthorized: false
+        //     }
+        // },
         pool: {
             max: 2,       
             min: 0,
